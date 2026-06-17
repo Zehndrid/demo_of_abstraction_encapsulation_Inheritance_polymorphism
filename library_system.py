@@ -41,3 +41,12 @@ class Magazine(LibraryItem):
     def __init__(self, title, item_id, issue_month):
         super().__init__(title, item_id)
         self.issue_month = issue_month
+
+class Magazine(LibraryItem):
+    def __init__(self, title, item_id, issue_month):
+        super().__init__(title, item_id)
+        self.issue_month = issue_month
+
+    # I am providing a different limit here to show polymorphism in action
+    def check_borrowing_limit(self):
+        return "Allowed to borrow for 3 days only."
