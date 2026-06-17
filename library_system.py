@@ -56,7 +56,7 @@ if __name__ == "__main__":
     python_book = Book("Advanced Python", "BK-1001", "Guido van Rossum")
     tech_mag = Magazine("Tech Monthly", "MG-2005", "June 2026")
 
-# I am building the interactive menu for the user
+
     # I am building the interactive menu for the user
     while True:
         print("\nAvailable Items:")
