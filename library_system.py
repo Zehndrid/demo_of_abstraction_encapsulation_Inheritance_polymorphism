@@ -57,31 +57,36 @@ if __name__ == "__main__":
     tech_mag = Magazine("Tech Monthly", "MG-2005", "June 2026")
 
 # I am building the interactive menu for the user
+    # I am building the interactive menu for the user
     while True:
         print("\nAvailable Items:")
         print("1. Advanced Python (Book)")
         print("2. Tech Monthly (Magazine)")
         print("3. Exit System")
 
-        user_choice = int(input("\nEnter the number of the item you want to scan: "))
+        try:
+            user_choice = int(input("\nEnter the number of the item you want to scan: "))
 
+            if user_choice == 1:
+                print("\n[Scanning Book...]")
+                time.sleep(1)
+                print(f"Item: {python_book.title}")
+                print(f"ID: {python_book.get_item_id()}") 
+                print(f"Rule: {python_book.check_borrowing_limit()}")
 
-        if user_choice == 1:
-            print("\n[Scanning Book...]")
-            time.sleep(1)
-            print(f"Item: {python_book.title}")
-            print(f"ID: {python_book.get_item_id()}") 
-            print(f"Rule: {python_book.check_borrowing_limit()}")
+            elif user_choice == 2:
+                print("\n[Scanning Magazine...]")
+                time.sleep(1)
+                print(f"Item: {tech_mag.title}")
+                print(f"ID: {tech_mag.get_item_id()}") 
+                print(f"Rule: {tech_mag.check_borrowing_limit()}")
 
-        elif user_choice == 2:
-            print("\n[Scanning Magazine...]")
-            time.sleep(1)
-            print(f"Item: {tech_mag.title}")
-            print(f"ID: {tech_mag.get_item_id()}") 
-            print(f"Rule: {tech_mag.check_borrowing_limit()}")
+            elif user_choice == 3:
+                print("\n[System shutting down. Goodbye!]")
+                break
+            else:
+                print("\n[!] Invalid selection. Please choose 1, 2, or 3.")
 
-        elif user_choice == 3:
-            print("\n[System shutting down. Goodbye!]")
-            break
-        else:
-            print("\n[!] Invalid selection. Please choose 1, 2, or 3.")
+        except ValueError:
+            # I added this exception handling so the program won't crash if the user types a letter
+            print("\n[!] Error: Please enter a numeric value.")
