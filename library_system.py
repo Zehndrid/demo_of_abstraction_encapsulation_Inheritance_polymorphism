@@ -64,3 +64,11 @@ if __name__ == "__main__":
         print("3. Exit System")
 
         user_choice = int(input("\nEnter the number of the item you want to scan: "))
+
+
+        if user_choice == 1:
+            print("\n[Scanning Book...]")
+            time.sleep(1)
+            print(f"Item: {python_book.title}")
+            print(f"ID: {python_book.get_item_id()}") 
+            print(f"Rule: {python_book.check_borrowing_limit()}")
