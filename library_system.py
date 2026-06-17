@@ -50,3 +50,8 @@ class Magazine(LibraryItem):
     # I am providing a different limit here to show polymorphism in action
     def check_borrowing_limit(self):
         return "Allowed to borrow for 3 days only."
+    
+if __name__ == "__main__":
+    # I am instantiating the objects here for testing
+    python_book = Book("Advanced Python", "BK-1001", "Guido van Rossum")
+    tech_mag = Magazine("Tech Monthly", "MG-2005", "June 2026")
