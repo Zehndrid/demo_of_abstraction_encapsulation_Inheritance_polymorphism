@@ -22,3 +22,8 @@ class LibraryItem(ABC):
     @abstractmethod
     def check_borrowing_limit(self):
         pass
+
+class Book(LibraryItem):
+    def __init__(self, title, item_id, author):
+        super().__init__(title, item_id)
+        self.author = author
