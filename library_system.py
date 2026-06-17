@@ -36,3 +36,8 @@ class Book(LibraryItem):
     # I am overriding the abstract method here specifically for Books
     def check_borrowing_limit(self):
         return "Allowed to borrow for 14 days."
+    
+class Magazine(LibraryItem):
+    def __init__(self, title, item_id, issue_month):
+        super().__init__(title, item_id)
+        self.issue_month = issue_month
