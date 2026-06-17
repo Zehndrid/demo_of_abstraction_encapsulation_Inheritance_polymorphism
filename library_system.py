@@ -9,3 +9,16 @@ class LibraryItem(ABC):
     @abstractmethod
     def check_borrowing_limit(self):
         pass
+
+class LibraryItem(ABC):
+    def __init__(self, title, item_id):
+        self.title = title
+        # I made this private so users can't change IDs directly
+        self.__item_id = item_id 
+
+    def get_item_id(self):
+        return self.__item_id
+
+    @abstractmethod
+    def check_borrowing_limit(self):
+        pass
