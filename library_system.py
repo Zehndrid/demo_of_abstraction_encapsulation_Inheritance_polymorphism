@@ -1,3 +1,10 @@
+# ---------------------------------------------------------
+# Final Project: OOP Implementation Demo
+# Author: Dan Efraim V. Hernandez
+# Description: I built this script to demonstrate Abstraction,
+# Encapsulation, Inheritance, and Polymorphism using a Library System.
+# ---------------------------------------------------------
+
 from abc import ABC, abstractmethod
 import time
 
